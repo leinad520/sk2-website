@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Investor Login · SK2 Venture Partners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="mark" aria-label="SK2 Venture Partners home">SK2</a>
+    <a href="index.html" class="header-link">&larr; Back to site</a>
+  </header>
+
+  <main class="auth-wrap">
+    <div class="auth-card fade d1">
+      <h1>Investor Portal</h1>
+      <p class="sub">Sign in to view your deals, statements, and documents.</p>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <div class="row">
+          <label><input type="checkbox" id="remember"> Remember me</label>
+          <a href="#" id="forgot">Forgot password?</a>
+        </div>
+        <button class="btn" type="submit" id="submit">Sign In</button>
+        <p class="form-msg" id="msg" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="auth-foot">
+        Access is limited to SK2 Venture Partners investors and their authorized
+        representatives.
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer simple">
+    <p class="footer-links">
+      <span>&copy; 2026 SK2 Venture Partners</span>
+    </p>
+  </footer>
+
+  <script>
+    /*
+     * NO SIGN-IN YET.
+     * There is no portal or account system behind this page. Nothing typed here is sent
+     * anywhere: submitting only shows a "contact your SK2 representative" message.
+     * When a real portal exists, replace handleSignIn() with a real identity provider
+     * (e.g. Auth0, Clerk, Supabase Auth) or your fund administrator's LP portal.
+     */
+    const form = document.getElementById('login-form');
+    const email = document.getElementById('email');
+    const password = document.getElementById('password');
+    const msg = document.getElementById('msg');
+    const submit = document.getElementById('submit');
+
+    function setInvalid(input, bad) {
+      input.closest('.field').classList.toggle('invalid', bad);
+    }
+
+    async function handleSignIn() {
+      await new Promise(r => setTimeout(r, 600));
+      return false;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      msg.className = 'form-msg';
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
+      const pwOk = password.value.length > 0;
+      setInvalid(email, !emailOk);
+      setInvalid(password, !pwOk);
+      if (!emailOk) { msg.textContent = 'Enter a valid email address.'; email.focus(); return; }
+      if (!pwOk) { msg.textContent = 'Enter your password.'; password.focus(); return; }
+
+      submit.disabled = true;
+      submit.textContent = 'Signing in…';
+      msg.textContent = '';
+      const ok = await handleSignIn();
+      submit.disabled = false;
+      submit.textContent = 'Sign In';
+      if (!ok) {
+        msg.className = 'form-msg ok';
+        msg.textContent = 'Online access is not yet available for this account. Please contact your SK2 representative.';
+      }
+    });
+
+    [email, password].forEach(i => i.addEventListener('input', () => setInvalid(i, false)));
+
+    document.getElementById('forgot').addEventListener('click', (e) => {
+      e.preventDefault();
+      msg.className = 'form-msg ok';
+      msg.textContent = 'To reset your password, please contact your SK2 representative.';
+    });
+  </script>
+</body>
+</html>

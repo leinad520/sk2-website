@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SK2 Venture Partners</title>
+  <meta name="description" content="SK2 Venture Partners invests in a select few category-defining technology companies. Seoul and San Francisco.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="mark" aria-label="SK2 Venture Partners home">SK2</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#about" class="hide-sm">About</a>
+      <a href="#portfolio" class="hide-sm">Portfolio</a>
+      <a href="#team" class="hide-sm">Team</a>
+      <a href="mailto:contact@sk2ventures.com">Contact</a>
+      <a href="login.html" class="login">Investor Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="lockup rise" aria-label="SK2 Venture Partners">
+        <span class="lockup-main" aria-hidden="true">SK2</span>
+        <span class="lockup-sub" aria-hidden="true">VENTURE PARTNERS</span>
+      </h1>
+      <p class="statement rise d2">
+        We invest in a select few category-defining technology companies.
+      </p>
+    </section>
+
+    <div class="facts rise d3">
+      <div class="fact"><span class="k">Focus</span><span class="v">Technology</span></div>
+      <div class="fact"><span class="k">Approach</span><span class="v">Concentrated</span></div>
+      <div class="fact"><span class="k">Offices</span><span class="v">Seoul &middot; San Francisco</span></div>
+      <div class="fact"><span class="k">Contact</span><a class="v" href="mailto:contact@sk2ventures.com">contact@sk2ventures.com</a></div>
+    </div>
+
+    <section id="about" class="split">
+      <h2>About</h2>
+      <div class="body">
+        <p class="lead">
+          SK2 Venture Partners is an investment firm focused on category-defining private
+          technology companies.
+        </p>
+      </div>
+    </section>
+
+    <section id="portfolio" class="split">
+      <h2>Portfolio</h2>
+      <div class="body wide">
+        <ul class="portfolio">
+          <li class="co"><span class="logo"><img src="logos/spacex.png" alt="SpaceX" style="--h:22px"></span><span class="k">Space</span></li>
+          <li class="co"><span class="logo"><img src="logos/anthropic.png" alt="Anthropic" style="--h:19px"></span><span class="k">AI</span></li>
+          <li class="co"><span class="logo"><img src="logos/openai.png" alt="OpenAI" style="--h:33px"></span><span class="k">AI</span></li>
+          <li class="co"><span class="logo"><img src="logos/neuralink.png" alt="Neuralink" style="--h:38px"></span><span class="k">Neurotechnology</span></li>
+          <li class="co"><span class="logo"><img src="logos/stripe.png" alt="Stripe" style="--h:36px"></span><span class="k">Fintech</span></li>
+          <li class="co"><span class="logo"><img src="logos/deel.png" alt="Deel" style="--h:30px"></span><span class="k">Global Payroll</span></li>
+          <li class="co"><span class="logo"><img src="logos/polymarket.png" alt="Polymarket" style="--h:31px"></span><span class="k">Crypto</span></li>
+          <li class="co"><span class="logo"><img src="logos/stoke.png" alt="Stoke Space" style="--h:29px"></span><span class="k">Space</span></li>
+        </ul>
+        <p class="note">
+          Selected investments by SK2 Venture Partners and its partners, including through
+          separately managed vehicles and prior firms.
+        </p>
+      </div>
+    </section>
+
+    <section id="team" class="split">
+      <h2>Team</h2>
+      <div class="body wide team">
+        <article class="person">
+          <h3>Daniel Sangyoon Kim</h3>
+          <span class="k">Founder &amp; Managing Partner</span>
+          <p>
+            Daniel leads the investment arm of a KOSDAQ-listed family business, taking a
+            value-driven, concentrated approach to public markets and venture. Previously a technical co-founder of
+            a venture-backed startup and a venture investor at Draper Associates, with prior
+            experience on Wall Street at Greenhill &amp; Co. and in long/short equity at Point72.
+          </p>
+          <p class="prev">Draper Associates &middot; Greenhill &middot; Point72 &middot; Columbia Business School (Value Investing Program)</p>
+        </article>
+        <article class="person">
+          <h3>Kendrick Geluz Kho</h3>
+          <span class="k">Founder &amp; Managing Partner</span>
+          <p>
+            Over a decade at the center of Silicon Valley entrepreneurship and venture capital.
+            Previously a Partner at GFC, a $3B global venture firm, and Head of Data Science at
+            Hone Capital, pioneering machine-learning-driven venture investing. Earlier, a data
+            scientist at Amazon. Kendrick holds three degrees from Stanford.
+          </p>
+          <p class="prev">GFC &middot; Hone Capital &middot; Amazon &middot; Stanford</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!-- Have counsel review -->
+    <p>
+      This website is for informational purposes only and does not constitute an offer to sell,
+      or a solicitation of an offer to buy, any security or interest in any fund, vehicle, or
+      account. Any such offer will be made only through definitive offering documents.
+    </p>
+    <p class="footer-links">
+      <span>&copy; <span id="yr">2026</span> SK2 Venture Partners</span>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
