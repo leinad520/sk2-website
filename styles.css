@@ -162,7 +162,7 @@ a { color: inherit; text-decoration: none; }
 .co .logo { height: 48px; display: flex; align-items: center; }
 .co img { height: var(--h, 28px); width: auto; max-width: 100%; display: block; }
 .co .k { margin: 0; }
-.split .note { font-size: 12px; color: var(--muted); margin: 24px 0 0; }
+.split .note { font-size: 12px; color: var(--muted); margin: 16px 0 0; }
 
 /* ---------- Home: team ---------- */
 .team { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 56px; }
